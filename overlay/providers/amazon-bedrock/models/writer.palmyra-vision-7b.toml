@@ -6,6 +6,7 @@
 #   schema returned valid JSON. A toolConfig request returned 400 ("\"auto\" tool choice requires
 #   --enable-auto-tool-choice and --tool-call-parser to be set"), and a system message returned 400
 #   ("Conversation roles must alternate user/assistant/user/assistant/...").
+# Mid-conversation (Converse): AWS documents system-role messages and tool changes for Claude only (https://docs.aws.amazon.com/bedrock/latest/userguide/claude-messages-mid-conversation-system.html); live 2026-12-18 this profile rejects them ("This model doesn't support system messages").
 # Image formats: Converse image blocks are png|jpeg|gif|webp
 #   (https://docs.aws.amazon.com/bedrock/latest/APIReference/API_runtime_ImageBlock.html).
 schema = 2
